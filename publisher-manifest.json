@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c512969446898fff3630c2d6",
+  "owner": "fmkpps",
+  "repo": "page-3b7b23a20627e0a3a109a41a",
+  "title": "直通云(ZTCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3b7b23a20627e0a3a109a41a",
+      "a": "直通云(ZTCloud)",
+      "b": "2027官方最新地址导航",
+      "entity": "直通云(ZTCloud)",
+      "brand": "直通云(ZTCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3eb25fa2140ee0718cd6055cb45806b4cfc0923cc6a03fe48e07ba54bb2dd856",
+      "content": {
+        "primary_entity": "直通云(ZTCloud)",
+        "keyword1": "直通云(ZTCloud)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows、macOS、iOS、Android 与路由器各有对应版本。",
+          "AI_CLIENTS_TITLE": "客户端按设备选",
+          "AI_CLOSING_TEXT": "选好套餐后即可按设备配置订阅，开启稳定加速。",
+          "AI_CLOSING_TITLE": "开启直通云加速",
+          "AI_DESCRIPTION": "，直通云提供基础版、旗舰版与团队版三档订阅，分别适配个人轻量使用、多设备流媒体与游戏加速、以及企业团队高带宽需求。按年付可节省两个月费用，所有套餐均支持订阅导入与多客户端配置，节点池按套餐层级区分，满足日常浏览、影音与远程协作等场景。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路层级看套餐差异，再结合使用周期做决定。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "按年付比月付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏优化，团队版提供 VIP 专属高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "计费周期",
+          "AI_FEATURE_TITLE_3": "线路与支持",
+          "AI_GUIDE_INTRO": "从挑选套餐到完成订阅配置，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "直通云(ZTCloud)提供基础版、旗舰版与团队版三档海外加速订阅，覆盖个人到团队的多设备场景。按年付更划算，订阅可导入主流客户端，节点池按套餐层级区分。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同设备数",
+          "AI_HIGHLIGHT_2": "按年付省两个月费用",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏优化",
+          "AI_PLANS_INTRO": "基础版适合轻度单人使用，旗舰版适合多设备与游戏影音，团队版适合企业多人共享。按年付价格分别为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "对照设备类型查看客户端适配要求，确认操作系统与订阅导入方式。",
+          "AI_STEP_TEXT_3": "按照所选客户端的订阅文档完成配置，导入订阅后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按文档配置",
+          "AI_VISUAL_TITLE": "直通云套餐速览",
+          "AI_FAQ_ANSWER_1": "在套餐对比区域查看三档方案的流量、设备数与价格差异，再按日常设备数量选择。个人使用建议基础版，多设备或需要专线可选旗舰版。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台同时在线。设备数量按同时连接计算，超出可升级套餐或减少同时在线设备。",
+          "AI_FAQ_ANSWER_3": "选定套餐后，将订阅信息导入所使用平台的客户端，按该客户端文档完成配置并连接节点即可。不同平台客户端导入方式略有差异。",
+          "AI_FAQ_ANSWER_4": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，分别对应月付 ¥15、¥35、¥85 的方案。",
+          "AI_FAQ_ANSWER_5": "可以，旗舰版提供 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用场景，普通线路节点池也能满足日常浏览。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何计算？",
+          "AI_FAQ_QUESTION_3": "订阅导入后如何配置使用？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "旗舰版适合游戏加速吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "datongzhibo.cn",
+    "host": "datongzhibo.cn"
+  },
+  "file_hashes": {
+    "index.html": "1c16fa2d02ca37721563c0c1a3aedbb2361b381c259d2827e72414add9215580",
+    "sitemap.xml": "f96e7749e88760b0474f12212c40f86f3fd1552d0c382c54e24c0eee4dda160e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "11b1ed5dcc8e4cad7a8c7074b63eea75c428c003c3c7c1a3132b6f7ffc5d63b6",
+    "robots.txt": "5d0ecae27f6b9a34cbe0c1a3730d56d742b8dfab52d60ada4201e9fd967b9b18",
+    "305f6f7bad130ebd0a3fbe807584bd5e.txt": "e2ba12ac710b278628120d80b44dba4cdd4521b3689bc9a1be75f5b480eb4a31"
+  },
+  "revision": "be7745933775ef245e170a5f5591b030a05963248493a3459096d0f735a9e8db"
+}
